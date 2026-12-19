@@ -12,7 +12,7 @@
 ## Как использовать
 ```bash
 chmod +x backup.sh
-./backup.sh путь/к/папке
+./backup.sh путь/к/папке'''
 
 ## Требования
 - Linux, Bash, tar
